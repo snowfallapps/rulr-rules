@@ -1,6 +1,6 @@
 # Clear Clipboard When Away
 
-Clear old copied content from the current Mac clipboard after five minutes of system inactivity. The Rule replaces it with the harmless text EMPTY when you step away.
+Clear the clipboard on Mac from Terminal, or use this Rulr Rule to replace the current clipboard item with EMPTY after five minutes of inactivity.
 
 Choose the idle threshold after importing. This reacts to time without user input, rather than requiring you to remember a cleanup shortcut.
 
@@ -10,11 +10,15 @@ Download the `.rulr` file and open it with Rulr, or use **Open this Rule in Rulr
 on the linked website page. Review permissions and app-specific settings before
 enabling the Rule. The instructions below refer to Rulr and that detail page.
 
-## Replace copied content when you step away
+## Clear the current clipboard now
 
-**When:** System Idle reaches five minutes. **Do:** Set Clipboard to Text replaces the current item with EMPTY. There is no script, shortcut or confirmation.
+Open Terminal, type the following command, and press Return. This replaces the current clipboard item with empty text.
 
-Use it as a cleanup step for content that should not remain ready for accidental pasting after a break. It replaces any current copied item, including an image or file reference.
+```sh
+pbcopy < /dev/null
+```
+
+To clear saved clipboard history in macOS 26, open Spotlight with Command + Space, then press Command + 4 and choose **More → Clear History**. If you use a third-party clipboard manager, clear its saved items inside that app. See [Apple's guide to Spotlight clipboard history](https://support.apple.com/en-ke/guide/mac-help/mchl40d5b86b/mac).
 
 ## Configure and try it
 

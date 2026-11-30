@@ -16,8 +16,6 @@ Use this Rule when several applications have multiple windows and cycling throug
 
 Unlike switching between applications, the picker lets you choose a specific window exposed by an app. It is useful when the app you need has several windows open.
 
-To choose between this Rule and a dedicated switching app, compare [Mac window switchers and AltTab alternatives](https://www.rulr.app/posts/mac-window-switchers/). The guide covers window previews, search, and browser-tab navigation so you can choose the features you need before importing.
-
 **When:** Press Option + Tab, or your replacement shortcut. **Do:** Show Window Switcher. There is no If Condition. The sample uses a horizontal layout and an empty application-exclusion list, so it starts without a custom filter for your work apps.
 
 ## Configure and try it
